@@ -1,0 +1,12 @@
+    /*
+    Folha de estilo em CASCATA
+    o ultimo sobrepoe o primeiro 
+    */
+
+    h1 {
+        color: red;
+    }
+
+    h1{
+        color: blue;
+    }
